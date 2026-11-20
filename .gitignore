@@ -1,0 +1,6 @@
+# Ignore Word documents at the repo root, keep the ones inside lab folders
+*.docx
+!LAB*/**/*.docx
+
+# Word lock/temp files
+~$*
